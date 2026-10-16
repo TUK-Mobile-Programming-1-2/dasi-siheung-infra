@@ -1,31 +1,9 @@
 {
   "date": "2026-10-16",
   "status": "reference-only-no-implementation",
-  "files": [
-    {
-      "source": "feat-infra/docs/infra/phase1.md",
-      "destination": "reference/environment-proposals/phase1.md",
-      "sourceSha256": "7e688f7b954f9b5c714a6ba79a7c719e652ce36ff14a7a3ecf6dc27f1459c1ce",
-      "sha256": "5f0aa6b0daa422db5ecdbc731371c5ec91ac3c958b242c6d11a0c75297b53fe6",
-      "sourceBranchSnapshot": "working-tree-reference",
-      "transformed": true
-    },
-    {
-      "source": "feat-infra/docs/infra/2026-10-14-development-readiness.md",
-      "destination": "reference/environment-proposals/2026-10-14-development-readiness.md",
-      "sourceSha256": "697f1d12fc9a5592532cdac6f50f009d1880ef161c56a350a792fd9448bbae93",
-      "sha256": "46b2d330e7c88ebf9dae18fecbb555d1cd1970f76ba5b17f518920db0c55670c",
-      "sourceBranchSnapshot": "working-tree-reference",
-      "transformed": true
-    },
-    {
-      "source": "feat-infra/docs/infra/2026-10-14-test-database.md",
-      "destination": "reference/environment-proposals/2026-10-14-test-database.md",
-      "sourceSha256": "0f9a2a2592e13e5a83a81166d27bd81b97c74dcd57d884668902e2b41c39cd85",
-      "sha256": "c46dea80b2a80809945734dd445cb64290f65d089757cd88b844f629311cc939",
-      "sourceBranchSnapshot": "working-tree-reference",
-      "transformed": true
-    }
-  ],
-  "notes": "기존 문서의 내부 AI 팀 표기는 이해 가능한 역할명으로 정리했습니다. source는 출처 추적용 이전 경로이고 새 팀의 역할이나 브랜치가 아닙니다."
+  "files": [],
+  "notes": [
+    "2026-10-16 사용자 정리 지시로 중복·구 계약·일회성 실행 기록을 삭제했습니다. 남은 source는 과거 자료의 출처이며 신규 팀 역할/승인/활성 계약을 뜻하지 않습니다.",
+    "문서는 최신 인계 안내와 상대 링크를 정리했고 이미지/PDF 원본은 보존했습니다. 삭제 내역은 docs 저장소 docs/cleanup-record.md를 확인합니다."
+  ]
 }
