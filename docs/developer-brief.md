@@ -1,8 +1,5 @@
-# 테스트·운영 인프라 인계
+# 테스트·운영 환경 설정 개발 인계
 
-이 저장소가 테스트와 운영 환경 설정의 단일 관리 위치입니다. 기존 dasi-siheung은 정리 승인 대기 중이며 중복 배포 소스 저장소로 사용하지 않습니다.
+테스트·운영 환경의 단일 관리 위치입니다. test/와 production/을 구분합니다. 특정 개인 머신 설치 기록·임시 DB 실행/종료 절차·옛 CI/AI 역할 규칙은 제거했습니다. 새 팀의 도구·버전·비밀 전달·실행/배포·검사를 새로 작성합니다. 신규 서버/CI는 아직 없습니다.
 
-- [테스트 환경](../test/README.md)
-- [운영 환경](../production/README.md)
-
-기존 인프라 코드·서버 실행기·CI·SQL·.env·키·계정 비밀번호는 복사하지 않았습니다. 아직 신규 서버/파이프라인이 없으며 새 개발자가 구현합니다. 실제 자원 생성·과금·배포를 수행하지 않았습니다.
+현재 기준은 [제품 범위](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)와 [미정 항목](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/pending-decisions.md)입니다. 코드·테스트·실행 환경을 구현하거나 배포하지 않았습니다.
