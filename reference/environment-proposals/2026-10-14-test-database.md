@@ -4,8 +4,8 @@
 최신 범위는 [개발 인계 기준](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)을 우선합니다. 관리자 웹은 제외하며 이전 시제품 코드는 이관하지 않습니다.
 
 준비일: 2026-10-14  
-목적: T2의 실제 PostgreSQL 조회·FK 통합 테스트를 위한 격리된 일회용 개발 DB.  
-상태: 실행 중이며 T2 사용을 위해 유지한다.
+목적: 백엔드 담당의 실제 PostgreSQL 조회·FK 통합 테스트를 위한 격리된 일회용 개발 DB.  
+상태: 실행 중이며 백엔드 담당 사용을 위해 유지한다.
 
 ## 접속 정보
 
@@ -54,10 +54,10 @@ Port `54272`는 시작 전에 loopback의 임의 포트를 커널에서 할당�
 
 ## 소유 및 종료
 
-현재 로컬 사용자 `woojin`이 PostgreSQL 서버 프로세스를 소유한다. T2가 통합 테스트에 사용하는 동안 실행 상태로 유지한다. 필요 여부가 끝난 뒤 **이 프로세스만** 정상 종료하려면 다음 명령을 실행한다.
+현재 로컬 사용자 `woojin`이 PostgreSQL 서버 프로세스를 소유한다. 백엔드 담당가 통합 테스트에 사용하는 동안 실행 상태로 유지한다. 필요 여부가 끝난 뒤 **이 프로세스만** 정상 종료하려면 다음 명령을 실행한다.
 
 ```sh
 /opt/homebrew/Cellar/postgresql@18/18.6/bin/pg_ctl -D /tmp/dasi-siheung-pg-test.Av4URo/data -m fast -w stop
 ```
 
-이 명령은 이 임시 data 디렉터리의 서버만 정지한다. `brew services`, 시스템 전체 서비스 또는 다른 PostgreSQL 프로세스를 조작하지 않는다. 종료 후에도 테스트 증거와 데이터가 필요한 동안 `/tmp/dasi-siheung-pg-test.Av4URo`를 보존하고, T2 사용 완료를 확인한 뒤에만 이 전용 임시 디렉터리를 삭제한다.
+이 명령은 이 임시 data 디렉터리의 서버만 정지한다. `brew services`, 시스템 전체 서비스 또는 다른 PostgreSQL 프로세스를 조작하지 않는다. 종료 후에도 테스트 증거와 데이터가 필요한 동안 `/tmp/dasi-siheung-pg-test.Av4URo`를 보존하고, 백엔드 담당 사용 완료를 확인한 뒤에만 이 전용 임시 디렉터리를 삭제한다.
