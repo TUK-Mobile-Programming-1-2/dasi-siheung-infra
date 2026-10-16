@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-16",
+  "status": "reference-only-no-implementation",
+  "files": [
+    {
+      "source": "feat-infra/docs/infra/phase1.md",
+      "destination": "reference/environment-proposals/phase1.md",
+      "sourceSha256": "7e688f7b954f9b5c714a6ba79a7c719e652ce36ff14a7a3ecf6dc27f1459c1ce",
+      "sha256": "46d2a31f862b682fb6c32973be0713aca2c2feed0f7f6941806e65f852e03bdf",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "feat-infra/docs/infra/2026-10-14-development-readiness.md",
+      "destination": "reference/environment-proposals/2026-10-14-development-readiness.md",
+      "sourceSha256": "697f1d12fc9a5592532cdac6f50f009d1880ef161c56a350a792fd9448bbae93",
+      "sha256": "aef8125a5c4564e8fe0b713fb4b4d5cc7d3e9e832725e8fc91759c85cd5da7d0",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    },
+    {
+      "source": "feat-infra/docs/infra/2026-10-14-test-database.md",
+      "destination": "reference/environment-proposals/2026-10-14-test-database.md",
+      "sourceSha256": "0f9a2a2592e13e5a83a81166d27bd81b97c74dcd57d884668902e2b41c39cd85",
+      "sha256": "c3e163f1f4c13adb28192adcd2e04c093618db95b04cfabd5fd2cf435c4643ce",
+      "sourceBranchSnapshot": "working-tree-reference",
+      "transformed": true
+    }
+  ]
+}
