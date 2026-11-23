@@ -7,7 +7,7 @@
 | API 서버 | Cloudtype (서울, 무료 플랜) | backend의 GitHub Actions(`cd.yml`) — main 병합 시 자동 배포 |
 | DB · 파일 | Supabase (서울) — PostgreSQL + PostGIS, Storage | backend 설정·Flyway 마이그레이션 |
 | DB 백업 | GitHub Actions (`db-backup.yml`) | backend — 매주 운영 DB 백업 |
-| 관리자 웹 | Vercel (develop 브랜치) | web의 `vercel.json` |
+| 관리자 웹 | Vercel (Git 미연결, CLI 수동 배포) | web의 `vercel.json` — `vercel deploy --prod` |
 | Android 앱 | APK 배포 (스토어 미배포) | android 빌드 설정 |
 
 - Cloudtype 무료 플랜이라 서버가 하루 한 번 중지됩니다.
