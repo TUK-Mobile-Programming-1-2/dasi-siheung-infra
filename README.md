@@ -1,24 +1,17 @@
-# 다시시흥 — 테스트·운영 환경 설정
+# 다시시흥 — 인프라 (초기 문서 보관)
 
-새 개발자가 처음부터 구현합니다. 이전 앱·서버 코드와 일회성 실행 기록은 재사용하지 않습니다.
+이 저장소에는 별도 인프라 코드가 없습니다. 실제 배포는 각 저장소와 아래 서비스에서 관리합니다.
 
-## 저장소 역할
+| 대상 | 서비스 | 관리 위치 |
+| --- | --- | --- |
+| API 서버 | Cloudtype (서울, 무료 플랜) | backend의 GitHub Actions(`cd.yml`) — main 병합 시 자동 배포 |
+| DB · 파일 | Supabase (서울) — PostgreSQL + PostGIS, Storage | backend 설정·Flyway 마이그레이션 |
+| DB 백업 | GitHub Actions (`db-backup.yml`) | backend — 매주 운영 DB 백업 |
+| 관리자 웹 | Vercel (Git 미연결, CLI 수동 배포) | web의 `vercel.json` — `vercel deploy --prod` |
+| Android 앱 | APK 배포 (스토어 미배포) | android 빌드 설정 |
+| iOS 앱 | 스토어 미배포 (Xcode로 빌드·실행) | ios 프로젝트 설정 |
 
-| 저장소                                                                        | 역할                              |
-| ----------------------------------------------------------------------------- | --------------------------------- |
-| [backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) | 서버 API·인증·도메인·데이터베이스 |
-| [android](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-android) | 공통·이용자·제공자 Android 앱     |
-| [web](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-web)         | 공간 검수·승인용 관리자 웹        |
-| [infra](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-infra)     | 테스트·운영 환경 설정             |
-| [docs](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs)       | 기획·디자인·QA·공통 결정          |
+- Cloudtype 무료 플랜이라 서버가 하루 한 번 중지됩니다.
+- 비밀키·인증키는 Git에 올리지 않고 각 서비스의 환경 변수로 관리합니다.
 
-기존 dasi-siheung은 사용자 요청대로 main·develop의 예약 목적 README만 유지하고 이전 작업 브랜치·초안 PR을 정리합니다. 테스트·운영은 infra에서 구분합니다.
-
-## 먼저 읽기
-
-- [제품 범위](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/product-scope.md)
-- [미정 항목](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/pending-decisions.md)
-- [브랜치 운영](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs/blob/main/docs/branching.md)
-- [개발 인계](docs/developer-brief.md)
-
-main은 검토 기준, develop은 개발 통합 기준이며 직접 push 대신 PR로 반영합니다. 현재 구현·실행 환경은 없습니다.
+관련 저장소: [backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) · [android](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-android) · [ios](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-ios) · [web](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-web)
